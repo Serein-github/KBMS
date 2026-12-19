@@ -1,0 +1,19 @@
+# Obsidian 本地界面状态（因设备而异，无需同步）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian 回收站
+.trash/
+
+# 临时文件 / 系统文件
+*.tmp
+*.tmp.*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 如不想上传第三方插件代码（约 3.4MB），可取消下面一行注释
+# .obsidian/plugins/
+
+# Claude Code 本地配置
+.claude/
