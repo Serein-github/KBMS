@@ -17,4 +17,4 @@ Sketch only the part of the interface the reader is deciding about. Use realisti
 </div>
 ```
 
-Use HTML and CSS alone for a static sketch. Reserve the accent for the primary action. Disable illustrative controls and omit window chrome. If the reader wants to try an interaction, use `explainers.md` and make clear which changes last only in the preview.
+Use HTML and CSS alone for a static sketch. Reserve `w-button` for the primary action. Disable illustrative controls and omit window chrome. If the reader wants to try an interaction, use `explainers.md` and make clear which changes last only in the preview.

@@ -1,6 +1,22 @@
 # Interactive explainers
 
-For a single slider use `widget.slider` from the quick start. For custom controls, adapt this full example. Let the reader change one assumption and see both the result and what drives it. Start with a useful example. Here the deposit stays fixed. The bar shows how much of the final balance comes from interest.
+For a single slider use `widget.slider` from the quick start. For two or three related inputs use `widget.calculator` in an inline script. Each key names a value in the calculation. Give a range the usual slider options or provide an array of `choices` and a matching initial `value`. Choices can be numbers or strings. The result has the same fields as `widget.slider`.
+
+```claudian-widget title="Growth of a 1000 dollar deposit"
+<script>
+widget.calculator({
+  years: {label:'Term', choices:[5,10,20], value:10, unit:' yr'},
+  rate: {label:'Annual rate', min:0, max:12, step:0.1, value:6.5, unit:'%'}
+}, ({years, rate}) => {
+  const balance = 1000 * (1 + rate / 100) ** years;
+  return {label:years + '-year balance', value:widget.format(Math.round(balance), 'USD')};
+});
+</script>
+```
+
+## Custom controls
+
+For custom controls, adapt this full example. Let the reader change one assumption and see both the result and what drives it. Start with a useful example. Here the deposit stays fixed. The bar shows how much of the final balance comes from interest.
 
 ```claudian-widget title="Ten years of compound interest"
 <div class="w-card">
