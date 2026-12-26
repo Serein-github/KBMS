@@ -62,24 +62,10 @@
       "environmentHash": "",
       "selectedModels": [
         {
-          "value": "default",
-          "label": "Default (recommended)",
-          "description": "Use the default model (currently deepseek-flash[1m])",
-          "resolvedModel": "deepseek-flash[1m]",
-          "reasoningMetadataResolved": true,
-          "supportedEffortLevels": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        },
-        {
           "value": "opus",
-          "label": "deepseek-flash[1m]",
-          "description": "Custom Opus model (1M context)",
-          "resolvedModel": "deepseek-flash[1m]",
+          "label": "DeepSeek-V4.1-Flash-1214",
+          "description": "Custom Opus model",
+          "resolvedModel": "DeepSeek-V4.1-Flash-1214",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
             "low",
@@ -92,7 +78,7 @@
         {
           "value": "fable",
           "label": "Fable",
-          "description": "Fable 5.2 · Most capable for your hardest and longest-running tasks · $8/$40 per Mtok",
+          "description": "Fable 5.2 · For your toughest challenges · $8/$40 per Mtok",
           "resolvedModel": "claude-fable-5-2",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
@@ -105,9 +91,9 @@
         },
         {
           "value": "sonnet",
-          "label": "deepseek-flash[1m]",
-          "description": "Custom Sonnet model (1M context)",
-          "resolvedModel": "deepseek-flash[1m]",
+          "label": "DeepSeek-V4.1-Flash-1214",
+          "description": "Custom Sonnet model",
+          "resolvedModel": "DeepSeek-V4.1-Flash-1214",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
             "low",
@@ -119,9 +105,9 @@
         },
         {
           "value": "haiku",
-          "label": "deepseek-flash",
+          "label": "DeepSeek-V4.1-Flash-1214",
           "description": "Custom Haiku model",
-          "resolvedModel": "deepseek-flash",
+          "resolvedModel": "DeepSeek-V4.1-Flash-1214",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
             "low",
