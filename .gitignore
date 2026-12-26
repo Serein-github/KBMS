@@ -17,3 +17,7 @@ desktop.ini
 
 # Claude Code 本地配置
 .claude/
+
+# 超过 GitHub 100MB 单文件上限的 PDF（无法推送，仅保留本地）
+/09_References/05_书籍与教材/assets/电路原理（原书第10版） (托马斯·L·弗洛伊德) (Z-Library).pdf
+/09_References/05_书籍与教材/assets/电路基础 精编版 ((美)查尔斯·K.亚历山大(CHA_ (Z-Library).pdf
